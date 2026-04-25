@@ -2,7 +2,9 @@ import imaplib
 import email
 from email.header import decode_header
 import os
+from dotenv import load_dotenv
 
+load_dotenv()
 def fetch_unread_emails(imap_url, username, password):
     """
     Connects to the specified IMAP server and fetches unread emails.
